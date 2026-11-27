@@ -20,7 +20,11 @@ class DescriptionOverride extends \Magento\Catalog\Block\Product\View\Descriptio
     protected function _toHtml(): string
     {
         $html = parent::_toHtml();
-        $html .= '<p>Hello World, this is a custom description!</p>';
+
+        if ($this->getData('at_code') === 'short_description') {
+            $html .= '<p>' . __('Descripción modificada por módulo VendorTest_HelloWorld') . '</p>';
+        }
+
         return $html;
     }
 }
