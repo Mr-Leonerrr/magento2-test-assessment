@@ -1,0 +1,23 @@
+{
+    "name": "vendor-test/hello-world-module",
+    "description": "This module creates a custom block that overrides the default product description block in Magento 2.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "author": [
+      {
+        "name": "Leonardo Natera",
+        "email": "lnatera27@gmail.com"
+      }
+    ],
+    "license": [
+      "MIT"
+    ],
+    "autoload": {
+      "psr-4": {
+        "VendorTest\\HelloWorld\\": ""
+      },
+      "files": [
+        "registration.php"
+      ]
+    }
+  }
